@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <roll>101</roll>
+        <name>Swati Nilakanth Nanavare</name>
+        <mother>Nilakanth Nanavare</mother>
+        <class>MSc CS 1st Year</class>
+        <python>85</python>
+        <java>78</java>
+        <javascript>72</javascript>
+        <html>90</html>
+        <css>88</css>
+    </student>
+
+    <student>
+        <roll>102</roll>
+        <name>Amit Kumar</name>
+        <mother>Sunita Kumar</mother>
+        <class>MSc CS 1st Year</class>
+        <python>30</python>
+        <java>42</java>
+        <javascript>35</javascript>
+        <html>40</html>
+        <css>38</css>
+    </student>
+
+    <student>
+        <roll>103</roll>
+        <name>Neha Sharma</name>
+        <mother>Rekha Sharma</mother>
+        <class>MSc CS 1st Year</class>
+        <python>70</python>
+        <java>65</java>
+        <javascript>80</javascript>
+        <html>75</html>
+        <css>68</css>
+    </student>
+</students>
